@@ -20,6 +20,12 @@ function Writing() {
 			<Section>
 				<ul className={style.List}>
 					<li>
+						<span className={style.Date}>11/2026</span>
+						<Link target="_blank" href="https://dev.to/bocharov/the-elevator-test-when-your-websocket-is-open-but-your-app-is-dead-2mc1">
+							The Elevator Test: When Your WebSocket Is Open but Your App Is Dead
+						</Link>
+					</li>
+					<li>
 						<span className={style.Date}>10/2026</span>
 						<Link target="_blank" href="https://dev.to/bocharov/virtualization-isnt-enough-making-long-lists-actually-fast-4cn2">
 							Virtualization Isn't Enough: Making Long Lists Actually Fast
