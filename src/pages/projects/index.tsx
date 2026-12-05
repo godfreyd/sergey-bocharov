@@ -1,4 +1,3 @@
-import Head from 'next/head';
 import Link from 'next/link';
 import { BaseLayout } from '../../components/layouts/BaseLayout';
 import { Button } from '../../components/Button';
@@ -7,14 +6,11 @@ import { Section } from '../../components/Section';
 
 function Projects() {
   return (
-    <BaseLayout>
-      <Head>
-        <title>Sergey Bocharov - Projects</title>
-        <meta
-          name="viewport"
-          content="initial-scale=1.0, width=device-width"
-        />
-      </Head>
+    <BaseLayout
+            title="Projects"
+            path="/projects"
+            description="Open source projects by Sergey Bocharov: Yandex UI, colibri-ui, html-csp-hash-generator, react-redux-ssr and other libraries on GitHub and npm."
+        >
       <Title tag="h1">Projects</Title>
       <Section>
         <ol>

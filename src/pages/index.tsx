@@ -4,10 +4,33 @@ import { Headline } from '../components/Headline';
 import { Title } from '../components/Title';
 import styles from '../styles/Home.module.scss';
 import { Cards } from 'src/components/Cards';
+import { SITE_URL, SITE_NAME } from 'src/components/PageMetadata';
+
+const jsonLd = [
+    {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: SITE_NAME,
+        url: SITE_URL,
+    },
+    {
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        name: SITE_NAME,
+        url: SITE_URL,
+        image: `${SITE_URL}/photo.jpg`,
+        jobTitle: 'Senior / Staff Software Engineer',
+        sameAs: [
+            'https://www.linkedin.com/in/bocharovsergey/',
+            'https://github.com/godfreyd',
+            'https://twitter.com/bocharov__s',
+        ],
+    },
+];
 
 export default function Home() {
     return (
-        <BaseLayout>
+        <BaseLayout path="/" jsonLd={jsonLd}>
             <>
                 <figure className={styles.user}>
                     <img src="/sergeybocharov.jfif" alt="Sergey Bocharov" />

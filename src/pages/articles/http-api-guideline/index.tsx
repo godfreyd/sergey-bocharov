@@ -1,4 +1,3 @@
-import Head from 'next/head';
 import { useEffect } from 'react';
 import { BaseLayout } from '../../../components/layouts/BaseLayout';
 import { Button } from '../../../components/Button';
@@ -43,14 +42,11 @@ function ApiGuideline({ content }: ApiGuidelineProps) {
     }, []);
 
     return (
-        <BaseLayout>
-            <Head>
-                <title>Sergey Bocharov - Writing - HTTP API Guideline</title>
-                <meta
-                    name="viewport"
-                    content="initial-scale=1.0, width=device-width"
-                />
-            </Head>
+        <BaseLayout
+            title="HTTP API Guideline"
+            path="/articles/http-api-guideline"
+            description="HTTP API Guideline by Sergey Bocharov: practical rules for designing consistent, predictable HTTP APIs."
+        >
             <Title tag="h1">HTTP API Guideline</Title>
             <Section>
                 <Markdown rehypePlugins={[rehypePrism]}>{content}</Markdown>

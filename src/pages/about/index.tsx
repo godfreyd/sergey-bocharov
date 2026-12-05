@@ -1,4 +1,3 @@
-import Head from 'next/head';
 import { BaseLayout } from '../../components/layouts/BaseLayout';
 import { Button } from '../../components/Button';
 import { Title } from '../../components/Title';
@@ -111,14 +110,11 @@ const Experiences = [
 ];
 
 const About = () => (
-    <BaseLayout>
-        <Head>
-            <title>Sergey Bocharov - About</title>
-            <meta
-                name="viewport"
-                content="initial-scale=1.0, width=device-width"
-            />
-        </Head>
+    <BaseLayout
+            title="About"
+            path="/about"
+            description="About Sergey Bocharov: career and experience as a frontend team lead and Senior / Staff Software Engineer at Sber, Yandex and other companies."
+        >
         <Title tag="h1">About</Title>
 
         <picture className={styles.User}>
